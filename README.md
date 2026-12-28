@@ -17,6 +17,7 @@ setup; none of these entries is presented as a finished production service.
 | Smart Home Simulator | Phone-as-flashlight smart home simulator in Python/Flask (OOP lab) | [Read setup](Smart-Home-Simulator-/README.md) | Coursework archive |
 | Stocks Trend Analyzer | Stock trend analysis with data structures (DSA lab) | [Read setup](Stocks%20Trend%20Analyzer/README.md) | Coursework archive |
 | AcadAI | GPA prediction, weak-subject detection, and career guidance desktop app | [Read setup](ai_academic_fixed/README.md) | Coursework archive |
+| Credit Card Fraud Detection | Time-aware credit-card fraud classification using simulated transaction data | [Read setup](Credit-Card-Fraud-Detection/README.md) | Coursework archive |
 | Medical Store Management System | React + Express + MySQL database lab project | [Read setup](msms/README.md) | Coursework archive |
 | CloudKernel | Java concurrency simulator for VM scheduling and synchronization | [Read setup](CloudKernel/README.md) | Coursework archive |
 | CodingMoves-RCPlus | WiFi-controlled RC car on NodeMCU (ESP8266) | [Read setup](CodingMoves-RCPlus/README.md) | Hardware-dependent coursework |
