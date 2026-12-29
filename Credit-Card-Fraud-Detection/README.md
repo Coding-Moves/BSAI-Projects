@@ -81,6 +81,6 @@ fraud-detection performance.
   Machine Learning for Credit Card Fraud Detection – Practical Handbook* by
   Le Borgne, Siblini, Lebichot, and Bontempi. See the
   [handbook repository](https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook).
-- Individual project by Muawiya Amir (2k24_BSAI_72).
+- Individual project by Muawiya Amir.
 - The code, notebook text, README, and report were written with AI assistance
   from Claude (Anthropic).
