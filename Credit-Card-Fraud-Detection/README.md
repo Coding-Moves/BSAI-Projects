@@ -5,6 +5,9 @@ Regression, Random Forest, and XGBoost on simulated payment transactions. It
 uses time-based train, validation, and test periods so the evaluation predicts
 future transactions from past data.
 
+- **Course:** Machine Learning (`AI-312`)
+- **Program:** B.S. Artificial Intelligence, Semester 5, NFC Institute of Engineering and Technology (NFC-IET)
+
 ## Requirements
 
 - Python 3.10–3.13
@@ -78,7 +81,6 @@ fraud-detection performance.
   Machine Learning for Credit Card Fraud Detection – Practical Handbook* by
   Le Borgne, Siblini, Lebichot, and Bontempi. See the
   [handbook repository](https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook).
-- Individual fifth-semester BSAI project by Muawiya Amir (2k24_BSAI_72),
-  completed for the Machine Learning course (AI-312).
+- Individual project by Muawiya Amir (2k24_BSAI_72).
 - The code, notebook text, README, and report were written with AI assistance
   from Claude (Anthropic).
